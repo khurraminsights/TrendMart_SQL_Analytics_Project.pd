@@ -1,4 +1,14 @@
-# 🛍️ TrendMart Sales Analysis – SQL & Power BI Portfolio Project
+# TrendMart · Retail sales in SQL
+
+Use the transaction CSV and SQL script to check the sales totals, then compare your results with the [Power BI companion project](https://github.com/khurraminsights/TrendMart-Sales-Analysis-Dashboard-in-PowerBI). Match the reporting dates and filters first.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [TrendMart Sales Analysis.sql](./TrendMart%20Sales%20Analysis.sql)
+- [SQL - Retail Sales Analysis_utf .csv](./SQL%20-%20Retail%20Sales%20Analysis_utf%20.csv)
+- [TrendMart_SQL_Analytics_Portfolio.pd.pdf](./TrendMart_SQL_Analytics_Portfolio.pd.pdf)
 
 ![a-modern-professional-cover-image-for-a-_yyVqNUQWTdeTM_430rVZdw_e3OtWcbSR5m0YqBeW5ajLg](https://github.com/user-attachments/assets/e6161ac3-77db-41b1-970f-a4b411046247)
 
@@ -129,9 +139,6 @@ This project demonstrates how **structured SQL analysis** combined with **Power 
 **Role:** Aspiring Data Analyst  
 **Tools:** SQL Server | Power BI | Excel  
 **LinkedIn:**  https://www.linkedin.com/in/khurram-naveed-0083851aa/
-**Email:** khurramnaveed4545@gmail.com
+**Email:** khurramnaveeddddd@gmail.com
 
 ---
-
-## 📁 Repository Contents
-
